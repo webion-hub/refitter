@@ -14,7 +14,7 @@
 
     <ItemGroup>
         <PackageReference Include="Microsoft.Build.Utilities.Core"
-                          Version="17.12.6"
+                          Version="17.12.50"
                           PrivateAssets="all"
                           ExcludeAssets="runtime"/>
     </ItemGroup>
